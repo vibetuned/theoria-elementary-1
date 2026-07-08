@@ -1,0 +1,77 @@
+# Elementary Harmony I — beginner course after Kitson's Elementary Harmony,
+# Part I (Oxford University Press, 1920, public domain; Kitson d. 1944).
+# Scan: https://archive.org/details/elementaryharmon01kits
+# Local extraction: /home/flux/projects/book-extraction/output/kitson
+# (text reliable, OMR unreliable — reconstruct examples, see omr-notes.md).
+# Kitson's text is PD English: quoting it is fine, but lesson prose stays
+# original for consistency with the rest of theoria.
+
+slug: elementary-1
+title: "Elementary Harmony I — after Kitson (Part I)"
+book:
+  work: "Kitson, Elementary Harmony, Part I (Oxford University Press, 1920)"
+  url: https://archive.org/details/elementaryharmon01kits
+
+# A module directory exists once work on it starts; this list is the plan.
+# One module per chapter — Kitson's chapters are already lesson-sized.
+modules:
+  - slug: 01-ear-training-intervals
+    title: "Ear-training in the major scale: degrees and intervals"
+    book: { chapters: ["I"], pages: "7-11" }
+    status: in-progress
+  - slug: 02-primary-triads
+    title: "Primary triads of the major key in root position"
+    book: { chapters: ["II"], pages: "12-22" }
+    status: in-progress
+  - slug: 03-primary-triads-minor
+    title: "Primary triads of the minor key in root position"
+    book: { chapters: ["III"], pages: "23-27" }
+    status: in-progress
+  - slug: 04-supertonic-submediant
+    title: "IIa and VIa in the major key; VIa in the minor key"
+    book: { chapters: ["IV"], pages: "28-38" }
+    status: in-progress
+  - slug: 05-first-inversions
+    title: "First inversions of triads in the major key"
+    book: { chapters: ["V"], pages: "39-48" }
+    status: in-progress
+  - slug: 06-first-inversions-minor
+    title: "Some first inversions in the minor key"
+    book: { chapters: ["VI"], pages: "49-55" }
+    status: in-progress
+  - slug: 07-melodic-minor
+    title: "The melodic minor scale"
+    book: { chapters: ["VII"], pages: "56-59" }
+    status: in-progress
+  - slug: 08-passing-notes
+    title: "Unaccented diatonic passing notes: major keys"
+    book: { chapters: ["VIII"], pages: "60-67" }
+    status: in-progress
+  - slug: 09-passing-notes-minor
+    title: "Unaccented diatonic passing notes: minor keys"
+    book: { chapters: ["IX"], pages: "68-72" }
+    status: in-progress
+  - slug: 10-six-four
+    title: "The chord of the six-four"
+    book: { chapters: ["X"], pages: "73-81" }
+    status: in-progress
+  - slug: 11-accented-passing-notes
+    title: "Accented passing notes"
+    book: { chapters: ["XI"], pages: "82-85" }
+    status: in-progress
+  - slug: 12-dominant-seventh
+    title: "The chord of the dominant seventh"
+    book: { chapters: ["XII"], pages: "86-93" }
+    status: in-progress
+  - slug: 13-diminished-augmented
+    title: "Diminished and augmented triads"
+    book: { chapters: ["XIII"], pages: "94-97" }
+    status: in-progress
+  - slug: 14-mediant-triad
+    title: "The mediant triad in the major key"
+    book: { chapters: ["XIV"], pages: "98-100" }
+    status: in-progress
+  - slug: 15-auxiliary-notes
+    title: "Auxiliary notes"
+    book: { chapters: ["XV"], pages: "101-105" }
+    status: in-progress

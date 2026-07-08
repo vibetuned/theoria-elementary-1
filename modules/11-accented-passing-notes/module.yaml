@@ -1,0 +1,26 @@
+slug: 11-accented-passing-notes
+title: "Accented passing notes"
+book:
+  chapters: ["XI"]
+  pages: "82-85"
+
+lessons:
+  - id: accented-passing
+    scene: TheAccentedPassing
+    content: content/en/accented-passing.md
+  - id: appendix-case
+    scene: TheAppendixCase
+    content: content/en/appendix-case.md
+
+exercises:
+  - type: accented-passing
+    items: 4
+    seeds: [1, 2]
+  - type: accented-passing
+    key: a
+    items: 4
+    seeds: [1]
+  - type: accented-passing
+    key: G
+    items: 4
+    seeds: [1]

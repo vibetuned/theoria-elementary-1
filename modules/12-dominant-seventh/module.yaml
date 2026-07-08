@@ -1,0 +1,26 @@
+slug: 12-dominant-seventh
+title: "The chord of the dominant seventh"
+book:
+  chapters: ["XII"]
+  pages: "86-93"
+
+lessons:
+  - id: dominant-seventh
+    scene: TheDominantSeventh
+    content: content/en/dominant-seventh.md
+  - id: inversions
+    scene: TheThreeInversions
+    content: content/en/inversions.md
+
+exercises:
+  - type: dominant-seventh-kitson
+    items: 5
+    seeds: [1, 2]
+  - type: dominant-seventh-kitson
+    key: a
+    items: 5
+    seeds: [1]
+  - type: dominant-seventh-kitson
+    key: G
+    items: 5
+    seeds: [1]

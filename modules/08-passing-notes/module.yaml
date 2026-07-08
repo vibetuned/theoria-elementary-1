@@ -1,0 +1,25 @@
+slug: 08-passing-notes
+title: "Unaccented diatonic passing notes: major keys"
+book:
+  chapters: ["VIII"]
+  pages: "60-67"
+
+lessons:
+  - id: passing-note
+    scene: ThePassingNote
+    content: content/en/passing-note.md
+  - id: passing-fifths
+    scene: ThePassingTrap
+    content: content/en/passing-fifths.md
+
+exercises:
+  - type: passing-rewrite
+    items: 4
+    seeds: [1, 2]
+  - type: passing-rewrite
+    key: G
+    items: 4
+    seeds: [1]
+  - type: passing-inner-voices
+    items: 4
+    seeds: [1, 2]

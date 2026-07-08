@@ -1,0 +1,26 @@
+slug: 13-diminished-augmented
+title: "Diminished and augmented triads"
+book:
+  chapters: ["XIII"]
+  pages: "94-97"
+
+lessons:
+  - id: prepared-discord
+    scene: ThePreparedDiscord
+    content: content/en/prepared-discord.md
+  - id: augmented-mediant
+    scene: TheAugmentedMediant
+    content: content/en/augmented-mediant.md
+
+exercises:
+  - type: discord-triads
+    items: 3
+    seeds: [1, 2]
+  - type: discord-triads
+    key: a
+    items: 5
+    seeds: [1, 2]
+  - type: discord-triads
+    key: e
+    items: 5
+    seeds: [1]

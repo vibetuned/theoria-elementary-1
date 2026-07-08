@@ -1,0 +1,28 @@
+slug: 05-first-inversions
+title: "First inversions of triads in the major key"
+book:
+  chapters: ["V"]
+  pages: "39-48"
+
+lessons:
+  - id: first-inversions
+    scene: TheFirstInversions
+    content: content/en/first-inversions.md
+  - id: sixth-moves
+    scene: TheSixthChordMoves
+    content: content/en/sixth-moves.md
+
+exercises:
+  - type: sixth-arrangement
+    items: 4
+    seeds: [1, 2]
+  - type: figured-phrase
+    items: 2
+    seeds: [1, 2]
+  - type: cadence-approach-6
+    items: 4
+    seeds: [1]
+  - type: cadence-approach-6
+    key: G
+    items: 4
+    seeds: [1]

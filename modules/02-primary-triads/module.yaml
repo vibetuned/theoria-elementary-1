@@ -1,0 +1,31 @@
+slug: 02-primary-triads
+title: "Primary triads of the major key in root position"
+book:
+  chapters: ["II"]
+  pages: "12-22"
+
+lessons:
+  - id: primary-triads
+    scene: ThePrimaryTriads
+    content: content/en/primary-triads.md
+  - id: four-voices
+    scene: FourVoicesSATB
+    content: content/en/four-voices.md
+  - id: cadences
+    scene: TheThreeCadences
+    content: content/en/cadences.md
+
+exercises:
+  - type: primary-arrangement
+    items: 4
+    seeds: [1, 2]
+  - type: primary-inner-voices
+    items: 6
+    seeds: [1, 2]
+  - type: cadence-writing
+    items: 4
+    seeds: [1]
+  - type: cadence-writing
+    key: G
+    items: 4
+    seeds: [1]

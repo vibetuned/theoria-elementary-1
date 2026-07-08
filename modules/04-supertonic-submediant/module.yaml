@@ -1,0 +1,29 @@
+slug: 04-supertonic-submediant
+title: "IIa and VIa in the major key; VIa in the minor key"
+book:
+  chapters: ["IV"]
+  pages: "28-38"
+
+lessons:
+  - id: secondary-triads
+    scene: TheSecondaryTriads
+    content: content/en/secondary-triads.md
+  - id: false-cadence
+    scene: TheFalseCadence
+    content: content/en/false-cadence.md
+
+exercises:
+  - type: close-approach
+    items: 4
+    seeds: [1, 2]
+  - type: close-approach
+    key: c
+    items: 3
+    seeds: [1]
+  - type: secondary-inner-voices
+    items: 6
+    seeds: [1, 2]
+  - type: secondary-inner-voices
+    key: G
+    items: 6
+    seeds: [1]

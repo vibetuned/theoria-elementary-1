@@ -1,0 +1,32 @@
+slug: 06-first-inversions-minor
+title: "Some first inversions in the minor key"
+book:
+  chapters: ["VI"]
+  pages: "49-55"
+
+lessons:
+  - id: minor-sixths
+    scene: TheMinorSixths
+    content: content/en/minor-sixths.md
+  - id: minor-sixth-cadences
+    scene: MinorSixthCadences
+    content: content/en/minor-sixth-cadences.md
+
+# the ch. V drills, now in minor keys
+exercises:
+  - type: sixth-arrangement
+    key: a
+    items: 4
+    seeds: [1, 2]
+  - type: figured-phrase
+    key: a
+    items: 2
+    seeds: [1, 2]
+  - type: cadence-approach-6
+    key: a
+    items: 4
+    seeds: [1]
+  - type: cadence-approach-6
+    key: d
+    items: 4
+    seeds: [1]

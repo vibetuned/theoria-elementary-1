@@ -1,0 +1,26 @@
+slug: 15-auxiliary-notes
+title: "Auxiliary notes"
+book:
+  chapters: ["XV"]
+  pages: "101-105"
+
+lessons:
+  - id: auxiliary
+    scene: TheAuxiliaryNote
+    content: content/en/auxiliary.md
+  - id: distances
+    scene: TheLowerNeighbour
+    content: content/en/distances.md
+
+exercises:
+  - type: auxiliary-decoration
+    items: 4
+    seeds: [1, 2]
+  - type: auxiliary-decoration
+    key: a
+    items: 4
+    seeds: [1, 2]
+  - type: auxiliary-decoration
+    key: G
+    items: 4
+    seeds: [1]

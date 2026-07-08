@@ -1,0 +1,26 @@
+slug: 14-mediant-triad
+title: "The mediant triad in the major key"
+book:
+  chapters: ["XIV"]
+  pages: "98-100"
+
+lessons:
+  - id: mediant
+    scene: TheMediant
+    content: content/en/mediant.md
+  - id: veiled-dominant
+    scene: TheVeiledDominant
+    content: content/en/veiled-dominant.md
+
+exercises:
+  - type: mediant-uses
+    items: 4
+    seeds: [1, 2]
+  - type: mediant-uses
+    key: G
+    items: 4
+    seeds: [1]
+  - type: mediant-uses
+    key: F
+    items: 4
+    seeds: [1]

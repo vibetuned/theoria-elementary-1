@@ -1,0 +1,36 @@
+slug: 03-primary-triads-minor
+title: "Primary triads of the minor key in root position"
+book:
+  chapters: ["III"]
+  pages: "23-27"
+
+lessons:
+  - id: minor-primaries
+    scene: TheMinorPrimaries
+    content: content/en/minor-primaries.md
+  - id: picardy
+    scene: ThePicardyThird
+    content: content/en/picardy.md
+
+# the same drills as module 02, now in minor keys — plus the Picardy close
+exercises:
+  - type: primary-arrangement
+    key: a
+    items: 4
+    seeds: [1, 2]
+  - type: primary-inner-voices
+    key: a
+    items: 6
+    seeds: [1, 2]
+  - type: cadence-writing
+    key: a
+    items: 4
+    seeds: [1]
+  - type: cadence-writing
+    key: e
+    items: 4
+    seeds: [1]
+  - type: picardy-close
+    key: a
+    items: 2
+    seeds: [1, 2]

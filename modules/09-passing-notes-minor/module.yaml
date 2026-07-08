@@ -1,0 +1,27 @@
+slug: 09-passing-notes-minor
+title: "Unaccented diatonic passing notes: minor keys"
+book:
+  chapters: ["IX"]
+  pages: "68-72"
+
+lessons:
+  - id: curious-passing
+    scene: TheCuriousPassing
+    content: content/en/curious-passing.md
+  - id: double-step
+    scene: TheDoubleStep
+    content: content/en/double-step.md
+
+exercises:
+  - type: passing-rewrite
+    key: a
+    items: 4
+    seeds: [1, 2]
+  - type: passing-rewrite
+    key: e
+    items: 4
+    seeds: [1]
+  - type: passing-inner-voices
+    key: a
+    items: 4
+    seeds: [1, 2]

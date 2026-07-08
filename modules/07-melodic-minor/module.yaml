@@ -1,0 +1,27 @@
+slug: 07-melodic-minor
+title: "The melodic minor scale"
+book:
+  chapters: ["VII"]
+  pages: "56-59"
+
+lessons:
+  - id: melodic-minor
+    scene: TheMelodicMinor
+    content: content/en/melodic-minor.md
+  - id: harmonizing-the-line
+    scene: HarmonizingTheDescent
+    content: content/en/harmonizing-the-line.md
+
+exercises:
+  - type: melodic-minor-line
+    key: a
+    items: 2
+    seeds: [1, 2]
+  - type: melodic-minor-line
+    key: e
+    items: 2
+    seeds: [1]
+  - type: melodic-minor-line
+    key: d
+    items: 2
+    seeds: [1]

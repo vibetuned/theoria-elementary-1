@@ -1,0 +1,29 @@
+slug: 10-six-four
+title: "The chord of the six-four"
+book:
+  chapters: ["X"]
+  pages: "73-81"
+
+lessons:
+  - id: cadential
+    scene: TheCadentialSixFour
+    content: content/en/cadential.md
+  - id: other-ways
+    scene: TheOtherSixFours
+    content: content/en/other-ways.md
+
+exercises:
+  - type: decorated-close
+    items: 4
+    seeds: [1, 2]
+  - type: decorated-close
+    key: a
+    items: 4
+    seeds: [1]
+  - type: six-four-ways
+    items: 3
+    seeds: [1, 2]
+  - type: six-four-ways
+    key: a
+    items: 3
+    seeds: [1]

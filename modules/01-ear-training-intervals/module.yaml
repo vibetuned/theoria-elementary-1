@@ -1,0 +1,23 @@
+slug: 01-ear-training-intervals
+title: "Ear-training in the major scale: degrees and intervals"
+book:
+  chapters: ["I"]
+  pages: "7-11"
+
+lessons:
+  - id: scale-degrees
+    scene: TheScaleDegrees
+    content: content/en/scale-degrees.md
+  - id: interval-qualities
+    scene: IntervalQualities
+    content: content/en/interval-qualities.md
+
+# Kitson's ch. I closes with ear-tests and interval drills from every degree;
+# the dictation answer key is the phrase the practice app plays.
+exercises:
+  - type: interval-spelling
+    items: 6
+    seeds: [1, 2]
+  - type: ear-test
+    items: 2
+    seeds: [1, 2]
