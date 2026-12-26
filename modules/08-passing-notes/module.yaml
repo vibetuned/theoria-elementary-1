@@ -5,12 +5,22 @@ book:
   pages: "60-67"
 
 lessons:
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
   - id: passing-note
     scene: ThePassingNote
     content: content/en/passing-note.md
-  - id: passing-fifths
+  - id: same-direction
+    scene: SameDirection
+    content: content/en/same-direction.md
+  - id: harsh-fourth
+    scene: TheHarshFourth
+    content: content/en/harsh-fourth.md
+  - id: two-in-a-row
+    scene: TwoInARow
+    content: content/en/two-in-a-row.md
+  - id: passing-trap
     scene: ThePassingTrap
-    content: content/en/passing-fifths.md
+    content: content/en/passing-trap.md
 
 exercises:
   - type: passing-rewrite

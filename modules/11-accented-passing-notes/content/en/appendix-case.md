@@ -1,31 +1,24 @@
-# The appendix case: G sharp without modulation
+# G natural without modulation
 
-**Source**: Kitson, Elementary Harmony, Part I (Oxford, 1920), appendix
-pp. ~103–105 (the raised note in a minor-key melody treated as an
-accented passing note). Original prose; the engraved examples are the
-book's own, restored from the scan.
+**Source**: Kitson, Elementary Harmony, Part I (Oxford, 1920), appendix, addendum to ch. XI (pp. 107–108). Original prose; the engraved examples are the book's own, restored from the scan.
 
-Kitson's appendix works one delicate case in full. A minor-key melody
-walks down through the raised seventh — and the writer wants **no
-modulation**. The answer: treat the raised note as an **accented passing
-note**, struck against the held harmony and resolving down.
+Kitson's appendix works one case in full. An A minor melody falls A, G,
+F, E, with G and F as two quick notes. To stay in A minor, the **G natural
+is an accented passing note**: struck over iv and falling to F, the
+harmony note. Two reasons. Two short notes are decoration, so harmonizing
+both would be clumsy. And the natural G exists only to lead down to F: if
+G were a harmony note it would be the leading note, G♯ — and the line would
+read G♯, F♯ instead.
 
-His reasoning, in two strokes: harmonizing both of two short, quick
-notes is inartistic — they are decoration, not harmony; and the raised
-note is only there to reach the harmony note below it. If it were itself
-harmonized, there would have been no reason to raise it at all.
+## On screen (video: TheAppendixCase)
 
-The appendix is this module's chapter in miniature: the accented passing
-note is how a melody keeps its color without dragging the harmony
-after it.
-
-## Narration (video: TheAppendixCase)
-
-1. A minor-key melody walks down through the raised seventh — and we
-   want no modulation.
-2. The book's own answer, restored from the scan: the raised note is an
-   accented passing note. Struck against the harmony, resolving down.
-3. Why not harmonize it? The notes are short — decoration, not harmony.
-   And the raised note exists only to reach the note below it.
-4. That is the whole art of this chapter: the melody keeps its color;
-   the harmony holds its ground.
+- title: G natural without modulation
+- melody: An A minor tune: A, two quick notes G and F, then E.
+- question: How do we harmonize it without leaving A minor?
+- answer: Kitson's answer: G is an accented passing note over iv, falling to F.
+- quick: Two quick notes are decoration: only one of them gets a chord.
+- natural: As a harmony note, G would be G sharp, with F sharp after it.
+- reason: The natural G only exists to lead down to F.
+- passing: G natural: passing
+- harmony: G sharp: harmony
+- remember: In A minor, a falling G natural is an accented passing note, not a harmony note.

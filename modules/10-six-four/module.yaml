@@ -5,12 +5,28 @@ book:
   pages: "73-81"
 
 lessons:
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
+  - id: six-four
+    scene: TheSixFour
+    content: content/en/six-four.md
   - id: cadential
     scene: TheCadentialSixFour
     content: content/en/cadential.md
-  - id: other-ways
-    scene: TheOtherSixFours
-    content: content/en/other-ways.md
+  - id: decorated-closes
+    scene: DecoratedCloses
+    content: content/en/decorated-closes.md
+  - id: passing-six-four
+    scene: ThePassingSixFour
+    content: content/en/passing-six-four.md
+  - id: auxiliary-six-four
+    scene: TheAuxiliarySixFour
+    content: content/en/auxiliary-six-four.md
+  - id: arpeggio-six-four
+    scene: TheArpeggioSixFour
+    content: content/en/arpeggio-six-four.md
+  - id: be-sparing
+    scene: BeSparing
+    content: content/en/be-sparing.md
 
 exercises:
   - type: decorated-close

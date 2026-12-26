@@ -5,12 +5,28 @@ book:
   pages: "101-105"
 
 lessons:
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
   - id: auxiliary
     scene: TheAuxiliaryNote
     content: content/en/auxiliary.md
-  - id: distances
-    scene: TheLowerNeighbour
-    content: content/en/distances.md
+  - id: upper
+    scene: UpperAuxiliaries
+    content: content/en/upper.md
+  - id: upper-minor
+    scene: UpperAuxiliariesInMinor
+    content: content/en/upper-minor.md
+  - id: below-root
+    scene: BelowTheRoot
+    content: content/en/below-root.md
+  - id: below-third
+    scene: BelowTheThird
+    content: content/en/below-third.md
+  - id: below-fifth
+    scene: BelowTheFifth
+    content: content/en/below-fifth.md
+  - id: appoggiatura
+    scene: TheAppoggiatura
+    content: content/en/appoggiatura.md
 
 exercises:
   - type: auxiliary-decoration

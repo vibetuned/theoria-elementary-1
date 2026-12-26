@@ -5,12 +5,19 @@ book:
   pages: "82-85"
 
 lessons:
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
   - id: accented-passing
     scene: TheAccentedPassing
     content: content/en/accented-passing.md
+  - id: strike-rules
+    scene: StrikeRules
+    content: content/en/strike-rules.md
   - id: appendix-case
     scene: TheAppendixCase
     content: content/en/appendix-case.md
+  - id: or-modulate
+    scene: OrModulate
+    content: content/en/or-modulate.md
 
 exercises:
   - type: accented-passing

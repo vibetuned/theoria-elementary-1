@@ -1,39 +1,36 @@
 # The major scale: eight steps, seven names
 
-**Source**: Kitson, Elementary Harmony, Part I (Oxford, 1920), ch. I pp. 7–8
-(the diatonic major scale, degree numerals and names). Kitson's English text
-is public domain; prose here is original.
+**Source**: Kitson, Elementary Harmony, Part I (Oxford, 1920), ch. I p. 7
+(§§1–2, the diatonic major scale, its degrees and their names). Original
+prose. The book numbers the degrees I–VII; this course writes 1–7 for
+degrees and keeps roman numerals for chords.
 
-Kitson's first rule stands over the whole course: *never write down what you
-do not hear, physically and mentally.* Before a single chord, the ear must
-own the scale.
+Kitson opens with a rule for the whole course: never write down what you do
+not hear, outwardly and inwardly. So the ear comes first, and it starts with
+the major scale. Each of its steps has a number and a name — **tonic**,
+**supertonic**, **mediant**, **subdominant**, **dominant**, **submediant**,
+**leading note** — and the eighth step is the tonic again, an octave higher.
 
-The major scale is eight steps, and each step has a number and a name. The
-Roman numerals I–VII designate the degrees; the octave of the tonic is
-written I′. The names describe each degree's relation to the tonic:
+## On screen (video: TheScaleDegrees)
 
-| Degree | Name |
-| --- | --- |
-| I | Tonic |
-| II | Supertonic |
-| III | Mediant |
-| IV | Subdominant |
-| V | Dominant |
-| VI | Submediant |
-| VII | Leading Note |
-
-The two anchors are **I** and **V** — tonic and dominant. Every other degree
-is heard by its pull toward one of these. The leading note is named for what
-it does: it leads, one small step, home to I′.
-
-## Narration (video: TheScaleDegrees)
-
-1. Eight steps — the major scale. Listen once, all the way up.
-2. Each step gets a number: I, II, III… up to VII, and then I again — the
-   octave, written I′.
-3. And each number has a name. The Tonic — home. The Supertonic — one step
-   above. The Mediant — midway to the fifth. The Subdominant, the Dominant —
-   the two pillars either side of home. The Submediant. And the Leading
-   Note — one small step below home, always wanting to rise.
-4. Two of these carry the whole key on their shoulders: the Tonic and the
-   Dominant. Know these two by ear before everything else.
+- title: The major scale: eight steps, seven names
+- hear: The major scale: eight steps up from C.
+- numbers: Each step gets a number, counted up from the tonic.
+- octave: The 8th step is the 1st again, an octave higher.
+- names: Each degree also has a name.
+- name-tonic: Tonic
+- name-supertonic: Supertonic
+- name-mediant: Mediant
+- name-subdominant: Subdominant
+- name-dominant: Dominant
+- name-submediant: Submediant
+- name-leading: Leading note
+- tonic: Home: the key is named after it.
+- supertonic: One step above the tonic.
+- mediant: Midway between tonic and dominant.
+- subdominant: The dominant's partner, a fifth below the tonic.
+- dominant: A fifth up: after the tonic, the strongest degree.
+- submediant: Midway down from tonic to subdominant.
+- leading: One small step below home: it leads up to the tonic.
+- pillars: Tonic and dominant are the pillars of the key. Know them first.
+- remember: Seven degrees, seven names. 1 is the tonic, 5 the dominant, 7 the leading note.

@@ -5,15 +5,37 @@ book:
   pages: "12-22"
 
 lessons:
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
   - id: primary-triads
     scene: ThePrimaryTriads
     content: content/en/primary-triads.md
+  - id: hearing-iv-and-v
+    scene: HearingIVandV
+    content: content/en/hearing-iv-and-v.md
   - id: four-voices
-    scene: FourVoicesSATB
+    scene: FourVoices
     content: content/en/four-voices.md
-  - id: cadences
-    scene: TheThreeCadences
-    content: content/en/cadences.md
+  - id: doubling
+    scene: DoublingTheRoot
+    content: content/en/doubling.md
+  - id: spacing
+    scene: SpacingTheVoices
+    content: content/en/spacing.md
+  - id: one-note-two-chords
+    scene: OneNoteTwoChords
+    content: content/en/one-note-two-chords.md
+  - id: connecting-chords
+    scene: ConnectingChords
+    content: content/en/connecting-chords.md
+  - id: consecutive-fifths
+    scene: NoConsecutiveFifths
+    content: content/en/consecutive-fifths.md
+  - id: perfect-cadence
+    scene: ThePerfectCadence
+    content: content/en/perfect-cadence.md
+  - id: plagal-and-half
+    scene: PlagalAndHalfCadences
+    content: content/en/plagal-and-half.md
 
 exercises:
   - type: primary-arrangement

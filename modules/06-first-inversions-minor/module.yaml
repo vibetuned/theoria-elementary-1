@@ -5,11 +5,24 @@ book:
   pages: "49-55"
 
 lessons:
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
   - id: minor-sixths
-    scene: TheMinorSixths
+    scene: MinorSixthChords
     content: content/en/minor-sixths.md
+  - id: compare
+    scene: MajorAndMinorCompared
+    content: content/en/compare.md
+  - id: v6
+    scene: TheLeadingNoteInTheBass
+    content: content/en/v6.md
+  - id: fences
+    scene: TwoMelodicFences
+    content: content/en/fences.md
+  - id: passing-minor
+    scene: ThePassingSixthInMinor
+    content: content/en/passing-minor.md
   - id: minor-sixth-cadences
-    scene: MinorSixthCadences
+    scene: MinorCadenceApproaches
     content: content/en/minor-sixth-cadences.md
 
 # the ch. V drills, now in minor keys

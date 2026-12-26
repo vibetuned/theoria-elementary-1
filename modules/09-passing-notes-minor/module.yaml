@@ -5,12 +5,16 @@ book:
   pages: "68-72"
 
 lessons:
-  - id: curious-passing
-    scene: TheCuriousPassing
-    content: content/en/curious-passing.md
-  - id: double-step
-    scene: TheDoubleStep
-    content: content/en/double-step.md
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
+  - id: minor-seventh-passes
+    scene: MinorSeventhPasses
+    content: content/en/minor-seventh-passes.md
+  - id: major-sixth-passes
+    scene: MajorSixthPasses
+    content: content/en/major-sixth-passes.md
+  - id: two-in-a-row-minor
+    scene: TwoInARowMinor
+    content: content/en/two-in-a-row-minor.md
 
 exercises:
   - type: passing-rewrite

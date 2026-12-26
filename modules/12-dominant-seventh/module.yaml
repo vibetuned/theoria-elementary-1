@@ -5,12 +5,34 @@ book:
   pages: "86-93"
 
 lessons:
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
   - id: dominant-seventh
     scene: TheDominantSeventh
     content: content/en/dominant-seventh.md
+  - id: seventh-falls
+    scene: TheSeventhFalls
+    content: content/en/seventh-falls.md
+  - id: fifth-omitted
+    scene: OmittingTheFifth
+    content: content/en/fifth-omitted.md
+  - id: seventh-to-octave
+    scene: NoSeventhToOctave
+    content: content/en/seventh-to-octave.md
+  - id: ornamental
+    scene: OrnamentalResolution
+    content: content/en/ornamental.md
   - id: inversions
-    scene: TheThreeInversions
+    scene: ThreeInversions
     content: content/en/inversions.md
+  - id: six-five
+    scene: TheSixFive
+    content: content/en/six-five.md
+  - id: four-three
+    scene: TheFourThree
+    content: content/en/four-three.md
+  - id: four-two
+    scene: TheFourTwo
+    content: content/en/four-two.md
 
 exercises:
   - type: dominant-seventh-kitson

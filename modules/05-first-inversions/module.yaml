@@ -5,12 +5,34 @@ book:
   pages: "39-48"
 
 lessons:
-  - id: first-inversions
-    scene: TheFirstInversions
-    content: content/en/first-inversions.md
-  - id: sixth-moves
-    scene: TheSixthChordMoves
-    content: content/en/sixth-moves.md
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
+  - id: first-inversion
+    scene: TheFirstInversion
+    content: content/en/first-inversion.md
+  - id: figuring
+    scene: FiguringTheSixth
+    content: content/en/figuring.md
+  - id: ear-test
+    scene: RootOrFirstInversion
+    content: content/en/ear-test.md
+  - id: doubling
+    scene: DoublingInTheSixth
+    content: content/en/doubling.md
+  - id: passing-sixth
+    scene: ThePassingSixth
+    content: content/en/passing-sixth.md
+  - id: same-bass
+    scene: SameBassNewFigure
+    content: content/en/same-bass.md
+  - id: consecutive-sixths
+    scene: ConsecutiveSixths
+    content: content/en/consecutive-sixths.md
+  - id: vii6-v
+    scene: NeverVii6ToV
+    content: content/en/vii6-v.md
+  - id: cadence-approaches
+    scene: NewCadenceApproaches
+    content: content/en/cadence-approaches.md
 
 exercises:
   - type: sixth-arrangement

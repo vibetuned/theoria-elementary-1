@@ -5,12 +5,22 @@ book:
   pages: "56-59"
 
 lessons:
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
   - id: melodic-minor
     scene: TheMelodicMinor
     content: content/en/melodic-minor.md
-  - id: harmonizing-the-line
-    scene: HarmonizingTheDescent
-    content: content/en/harmonizing-the-line.md
+  - id: four-figures
+    scene: TheFourFigures
+    content: content/en/four-figures.md
+  - id: raised-sixth
+    scene: TheRaisedSixth
+    content: content/en/raised-sixth.md
+  - id: flat-seventh
+    scene: TheFlatSeventh
+    content: content/en/flat-seventh.md
+  - id: never-side-by-side
+    scene: NeverSideBySide
+    content: content/en/never-side-by-side.md
 
 exercises:
   - type: melodic-minor-line

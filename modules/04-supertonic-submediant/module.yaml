@@ -5,12 +5,31 @@ book:
   pages: "28-38"
 
 lessons:
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
   - id: secondary-triads
     scene: TheSecondaryTriads
     content: content/en/secondary-triads.md
+  - id: half-closes
+    scene: NewHalfCloses
+    content: content/en/half-closes.md
+  - id: tritone
+    scene: TheTritoneStep
+    content: content/en/tritone.md
+  - id: ii-to-i
+    scene: NeverIIToI
+    content: content/en/ii-to-i.md
   - id: false-cadence
     scene: TheFalseCadence
     content: content/en/false-cadence.md
+  - id: false-cadence-minor
+    scene: FalseCadenceInMinor
+    content: content/en/false-cadence-minor.md
+  - id: exposed-fifths
+    scene: ExposedFifths
+    content: content/en/exposed-fifths.md
+  - id: approaches
+    scene: ApproachingTheFullClose
+    content: content/en/approaches.md
 
 exercises:
   - type: close-approach

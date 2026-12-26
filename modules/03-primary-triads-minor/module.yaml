@@ -5,12 +5,25 @@ book:
   pages: "23-27"
 
 lessons:
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
+  - id: harmonic-minor
+    scene: TheHarmonicMinor
+    content: content/en/harmonic-minor.md
   - id: minor-primaries
-    scene: TheMinorPrimaries
+    scene: MinorPrimaryTriads
     content: content/en/minor-primaries.md
+  - id: augmented-second
+    scene: NoAugmentedSecond
+    content: content/en/augmented-second.md
+  - id: minor-cadences
+    scene: MinorCadences
+    content: content/en/minor-cadences.md
   - id: picardy
-    scene: ThePicardyThird
+    scene: TheTierceDePicardie
     content: content/en/picardy.md
+  - id: ear-test
+    scene: MinorOrMajorEnding
+    content: content/en/ear-test.md
 
 # the same drills as module 02, now in minor keys — plus the Picardy close
 exercises:

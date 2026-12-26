@@ -1,31 +1,17 @@
-# The auxiliary note
+# The auxiliary note: step away, step back
 
-**Source**: Kitson, Elementary Harmony, Part I (Oxford, 1920), ch. XV
-pp. 101, 103 (§§1–3, 5–6: the auxiliary note; upper auxiliaries; accent
-and the appoggiatura). Original prose.
+**Source**: Kitson, Elementary Harmony, Part I (Oxford, 1920), ch. XV §1, p. 101 (Ex. 179). Original prose.
 
-The course's last unessential note is its gentlest: the **auxiliary
-note** leaves a harmony tone by step and comes straight back to it —
-where the passing note travels, the auxiliary merely waves.
+An **auxiliary note** is an unessential note taken **by step between two
+statements of the same harmony note**. The voice leaves its note, a step
+up or a step down, and comes straight back, while the harmony holds
+underneath. Where a passing note travels on, the auxiliary returns.
 
-Its grammar:
+## On screen (video: TheAuxiliaryNote)
 
-- Taken by step **between two statements of the same harmony note**; the
-  harmony holds beneath it.
-- **Upper** auxiliaries are **diatonic**. In the minor key the harmonic
-  scale serves over V and I — and where the raised seventh would gape an
-  augmented second away, the **minor seventh** stands in as the upper
-  neighbour: one more case of the rule the course already owns.
-- Auxiliaries may be **accented**; and one **approached by leap** instead
-  of by step has a name of its own — the **appoggiatura**, the leaning
-  note that chapter XI taught in passing-note clothing.
-
-## Narration (video: TheAuxiliaryNote)
-
-1. The last unessential note is the gentlest: it leaves a harmony tone
-   by step — and comes straight back.
-2. The passing note travels; the auxiliary waves.
-3. Above the tone, keep it diatonic. In minor, where the raised seventh
-   would gape, the minor seventh stands in — the old rule, one more time.
-4. Accent it if you like; approach it by leap and it earns its own name:
-   the appoggiatura. Decoration, always — the harmony never moves.
+- title: The auxiliary note: step away, step back
+- held: One chord, held. The soprano sits on C.
+- upper: It steps up to D and straight back to C: an upper auxiliary note.
+- lower: Or down to B and back to C: a lower auxiliary note.
+- line: The soprano sings C, D, C, B, C. The other voices never move.
+- remember: An auxiliary note steps away from a harmony note and straight back to it, while the harmony holds.

@@ -1,27 +1,22 @@
 # The Tierce de Picardie
 
 **Source**: Kitson, Elementary Harmony, Part I (Oxford, 1920), ch. III
-pp. 26–27 (cadences in minor; the Tierce de Picardie; the accidental under
-a bass note). Original prose.
+p. 24 (§§4–5, the Tierce de Picardie; an accidental under a bass note).
+Original prose.
 
-The cadences work in minor exactly as in major — perfect V–i, plagal iv–i,
-imperfect ending on V — with the leading note rising as always.
+The last chord of a minor-key piece sometimes has its third raised, so the
+music ends on a **major** tonic chord: the **Tierce de Picardie**. Kitson
+notes that sixteenth-century composers never ended on a minor chord at all
+— they raised the third or left it out. In figured bass, an accidental
+written under a bass note alters the third above it: a sharp under the
+final bass asks for exactly this raised third.
 
-But the final chord has an old option: sharpen its third, and the piece
-ends on a **major** tonic chord in a minor key. This is the **Tierce de
-Picardie**. Sixteenth-century composers would not end on a minor chord at
-all — they raised the third or left it out; the raised close still sounds
-like a door opening at the last moment.
+## On screen (video: TheTierceDePicardie)
 
-A notation detail from the figured-bass tradition: an accidental written
-under a bass note alters the **third above that bass**. A sharp under the
-final bass note is precisely how a Picardy third is asked for.
-
-## Narration (video: ThePicardyThird)
-
-1. A perfect cadence in A minor: V — with its sharpened leading note — and
-   home to i. The expected minor ending.
-2. Now the same cadence with one change: the third of the final chord is
-   raised. C becomes C sharp. The phrase ends major.
-3. That is the Tierce de Picardie — the old writers' way out of ending on a
-   minor chord. One accidental, and the last door opens.
+- title: The Tierce de Picardie
+- minor: The expected minor ending: V to i.
+- raised: The same cadence, one change: the last chord's third is raised to C♯.
+- picardy: That is the Tierce de Picardie: a major ending in a minor key.
+- history: In the 1500s no piece ended on a minor chord: the third was raised or left out.
+- figure: In figured bass, a sharp under the bass note asks for this raised third.
+- remember: The Tierce de Picardie raises the third of the final tonic chord: the minor piece ends major.

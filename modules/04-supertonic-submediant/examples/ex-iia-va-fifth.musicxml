@@ -158,14 +158,12 @@
         </note>
       <note default-x="210.44" default-y="-140.00">
         <pitch>
-          <step>A</step>
-          <alter>-1</alter>
+          <step>G</step>
           <octave>2</octave>
           </pitch>
         <duration>4</duration>
         <voice>5</voice>
         <type>whole</type>
-        <accidental>flat</accidental>
         <staff>2</staff>
         </note>
       <note default-x="210.44" default-y="-110.00">

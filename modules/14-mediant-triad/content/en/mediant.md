@@ -1,33 +1,17 @@
-# The mediant: iii at last
+# The mediant: between I and V
 
-**Source**: Kitson, Elementary Harmony, Part I (Oxford, 1920), ch. XIV
-pp. 98–99 (§§1–2: the root-position mediant and its first inversion).
-Original prose.
+**Source**: Kitson, Elementary Harmony, Part I (Oxford, 1920), ch. IV §1, p. 28 ("an edged tool"); ch. XIV, p. 98. Original prose.
 
-The chord the book called an *edged tool* back in chapter IV finally gets
-its handle. The mediant sits midway between the key's two poles — it
-shares two tones with I and two with V — and that in-between quality is
-both its color and its danger.
+Back in chapter IV Kitson set iii aside as an **edged tool**. Its
+problem is also its colour: E–G–B shares **two notes with I** (E and G)
+and **two with V** (G and B), so it belongs fully to neither. Chapter XIV
+gives the rules that make it safe to use.
 
-Kitson's fences:
+## On screen (video: TheMediantTriad)
 
-- **Root position**: the mediant keeps at least one **common tone** with
-  the chord before *and* the chord after. One exception: harmonizing the
-  **descending scale** (8–7–6), iii may fall to IV — the classic
-  I–iii–IV walk under the falling soprano.
-- **First inversion**: freer — stand it between two other first
-  inversions (the consecutive-sixths walk), or between common-tone
-  neighbours, as before.
-
-Handled inside those fences, iii turns the plainest progressions
-bittersweet; outside them it merely sounds lost.
-
-## Narration (video: TheMediant)
-
-1. The edged tool from chapter four finally gets its handle: the mediant.
-2. Its fence in root position: a common tone with the neighbour on each
-   side.
-3. And one famous exception: under the falling scale — eight, seven,
-   six — iii steps down to IV. The oldest walk in the book.
-4. In first inversion it strolls more freely — best of all between two
-   other sixth chords.
+- title: The mediant: between I and V
+- edged: The triad on the 3rd degree: iii, E–G–B. Kitson called it an edged tool.
+- with-i: It shares two notes with I: E and G.
+- with-v: And two notes with V: G and B.
+- between: Half tonic, half dominant. That is its colour, and its danger.
+- remember: iii shares two notes with I and two with V. Handle it with care.

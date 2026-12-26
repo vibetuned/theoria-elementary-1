@@ -5,9 +5,19 @@ book:
   pages: "98-100"
 
 lessons:
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
   - id: mediant
-    scene: TheMediant
+    scene: TheMediantTriad
     content: content/en/mediant.md
+  - id: common-tones
+    scene: CommonTones
+    content: content/en/common-tones.md
+  - id: falling-scale
+    scene: TheFallingScale
+    content: content/en/falling-scale.md
+  - id: mediant-sixth
+    scene: TheMediantSixth
+    content: content/en/mediant-sixth.md
   - id: veiled-dominant
     scene: TheVeiledDominant
     content: content/en/veiled-dominant.md

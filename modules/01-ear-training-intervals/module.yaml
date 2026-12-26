@@ -5,12 +5,31 @@ book:
   pages: "7-11"
 
 lessons:
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
   - id: scale-degrees
     scene: TheScaleDegrees
     content: content/en/scale-degrees.md
-  - id: interval-qualities
-    scene: IntervalQualities
-    content: content/en/interval-qualities.md
+  - id: melodic-harmonic
+    scene: MelodicAndHarmonic
+    content: content/en/melodic-harmonic.md
+  - id: intervals-from-tonic
+    scene: IntervalsFromTheTonic
+    content: content/en/intervals-from-tonic.md
+  - id: consonance
+    scene: ConsonantAndDissonant
+    content: content/en/consonance.md
+  - id: compound
+    scene: CompoundIntervals
+    content: content/en/compound.md
+  - id: other-degrees
+    scene: FromTheSecondDegree
+    content: content/en/other-degrees.md
+  - id: f-and-b
+    scene: TheOddFourthAndFifth
+    content: content/en/f-and-b.md
+  - id: ear-test
+    scene: DegreeEarTest
+    content: content/en/ear-test.md
 
 # Kitson's ch. I closes with ear-tests and interval drills from every degree;
 # the dictation answer key is the phrase the practice app plays.

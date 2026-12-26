@@ -1,26 +1,19 @@
-# Minor cadences through the sixth chords
+# New roads to the minor cadences: ii°6
 
 **Source**: Kitson, Elementary Harmony, Part I (Oxford, 1920), ch. VI
-pp. 53–55 (the ch. V idioms transferred to minor; new cadence approaches).
-Original prose.
+p. 52 (§4 (g)–(j), new approaches to the perfect, false, half and plagal
+cadences in minor). Original prose.
 
-Every idiom of the previous chapter carries over: the passing vii°6
-between i and i6; 5/3 and 6/3 exchanged over one bass note; consecutive
-sixths on a stepping bass; the first inversion reached from a falling
-third — all of it works in minor, under the two melodic fences.
+In minor the supertonic triad is diminished, so in root position it was
+not available. In first inversion it is: **ii°6** makes the classic
+approach to the minor cadence, ii°6–V–i, its bass on the 4th degree. The
+same chord leads into the false close ii°6–V–VI (the third of VI doubled,
+as always), and i6 opens the plagal close i6–iv–i.
 
-The prize is again the cadence. **ii°6** — the diminished supertonic that
-root position cannot use — makes the classic minor approach to the full
-close: ii°6–V–i, bass stepping IV–V–I. The false close V–VI keeps its
-doubled third; the half close and plagal close gain their stepwise
-approaches just as in major.
+## On screen (video: MinorCadenceApproaches)
 
-## Narration (video: MinorSixthCadences)
-
-1. Everything the sixth chord does in major, it does in minor — around the
-   two fences.
-2. The prize: ii°6. Useless in root position — diminished — the supertonic
-   in first inversion makes the classic minor approach to the close.
-3. ii°6, V, i: the bass steps, the leading note rises, the phrase lands.
-4. Use these as ear-tests, as the book says: hear root or third in the
-   bass before you write.
+- title: New roads to the minor cadences: ii°6
+- perfect: ii°6, V, i: the diminished supertonic leads to the full close.
+- false: ii°6, V, VI: the same road into the false close.
+- plagal: i6, iv, i: the bass steps up C, D before the plagal close.
+- remember: In minor, ii°6 is the classic approach to V: ii°6–V–i.

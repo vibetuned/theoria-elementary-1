@@ -5,12 +5,25 @@ book:
   pages: "94-97"
 
 lessons:
-  - id: prepared-discord
-    scene: ThePreparedDiscord
-    content: content/en/prepared-discord.md
-  - id: augmented-mediant
-    scene: TheAugmentedMediant
-    content: content/en/augmented-mediant.md
+  # short videos, one idea each (on-screen text: content/<lang>/<id>.md)
+  - id: diminished-triads
+    scene: TheDiminishedTriads
+    content: content/en/diminished-triads.md
+  - id: preparation
+    scene: PreparingTheDiscord
+    content: content/en/preparation.md
+  - id: resolution
+    scene: ResolvingTheDiscord
+    content: content/en/resolution.md
+  - id: never-doubled
+    scene: NeverDoubled
+    content: content/en/never-doubled.md
+  - id: augmented-triad
+    scene: TheAugmentedTriad
+    content: content/en/augmented-triad.md
+  - id: augmented-dominant
+    scene: AugmentedDominant
+    content: content/en/augmented-dominant.md
 
 exercises:
   - type: discord-triads
